@@ -1,49 +1,49 @@
-merchant_id,merchant,domain,category,in_panel,exclusion_reason,simplycodes_page_url,retailmenot_page_url,couponscom_page_url,slickdeals_page_url
-M001,Old Navy,oldnavy.gap.com,apparel,Y,,,,,
-M002,Gap,gap.com,apparel,Y,,,,,
-M003,Nike,nike.com,apparel,Y,,,,,
-M004,Adidas,adidas.com,apparel,Y,,,,,
-M005,Levi's,levi.com,apparel,Y,,,,,
-M006,American Eagle,ae.com,apparel,Y,,,,,
-M007,J.Crew,jcrew.com,apparel,Y,,,,,
-M008,Kohl's,kohls.com,apparel,Y,,,,,
-M009,Sephora,sephora.com,beauty,Y,,,,,
-M010,Ulta Beauty,ulta.com,beauty,Y,,,,,
-M011,e.l.f. Cosmetics,elfcosmetics.com,beauty,Y,,,,,
-M012,MAC Cosmetics,maccosmetics.com,beauty,Y,,,,,
-M013,Clinique,clinique.com,beauty,Y,,,,,
-M014,Dermstore,dermstore.com,beauty,Y,,,,,
-M015,Bath & Body Works,bathandbodyworks.com,beauty,Y,,,,,
-M016,Glossier,glossier.com,beauty,Y,,,,,
-M017,Best Buy,bestbuy.com,electronics,Y,,,,,
-M018,Dell,dell.com,electronics,Y,,,,,
-M019,Lenovo,lenovo.com,electronics,Y,,,,,
-M020,HP,hp.com,electronics,Y,,,,,
-M021,Samsung,samsung.com,electronics,Y,,,,,
-M022,Newegg,newegg.com,electronics,Y,,,,,
-M023,B&H Photo,bhphotovideo.com,electronics,Y,,,,,
-M024,Logitech,logitech.com,electronics,Y,,,,,
-M025,Wayfair,wayfair.com,home,Y,,,,,
-M026,Target,target.com,home,Y,,,,,
-M027,Pottery Barn,potterybarn.com,home,Y,,,,,
-M028,West Elm,westelm.com,home,Y,,,,,
-M029,Home Depot,homedepot.com,home,Y,,,,,
-M030,Lowe's,lowes.com,home,Y,,,,,
-M031,Crate & Barrel,crateandbarrel.com,home,Y,,,,,
-M032,Brooklinen,brooklinen.com,home,Y,,,,,
-M033,DoorDash,doordash.com,food_delivery,Y,,,,,
-M034,Uber Eats,ubereats.com,food_delivery,Y,,,,,
-M035,Grubhub,grubhub.com,food_delivery,Y,,,,,
-M036,Instacart,instacart.com,food_delivery,Y,,,,,
-M037,HelloFresh,hellofresh.com,food_delivery,Y,,,,,
-M038,Factor,factor75.com,food_delivery,Y,,,,,
-M039,Papa John's,papajohns.com,food_delivery,Y,,,,,
-M040,Domino's,dominos.com,food_delivery,Y,,,,,
-M041,Expedia,expedia.com,travel_and_services,Y,,,,,
-M042,Hotels.com,hotels.com,travel_and_services,Y,,,,,
-M043,Booking.com,booking.com,travel_and_services,Y,,,,,
-M044,Priceline,priceline.com,travel_and_services,Y,,,,,
-M045,Turo,turo.com,travel_and_services,Y,,,,,
-M046,Vistaprint,vistaprint.com,travel_and_services,Y,,,,,
-M047,Shutterfly,shutterfly.com,travel_and_services,Y,,,,,
-M048,Chewy,chewy.com,travel_and_services,Y,,,,,
+merchant_id,merchant,domain,category,in_panel,exclusion_reason,simplycodes_page_url,retailmenot_page_url,couponscom_page_url,slickdeals_page_url,links_note
+M001,Old Navy,oldnavy.gap.com,apparel,Y,,https://simplycodes.com/store/oldnavy.gap.com,https://www.retailmenot.com/view/oldnavy.com,https://www.coupons.com/coupon-codes/old-navy,https://slickdeals.net/coupons/old-navy/,"confirmed: simplycodes, couponscom, slickdeals; best guess, unchecked: retailmenot"
+M002,Gap,gap.com,apparel,Y,,https://simplycodes.com/store/gap.com,https://www.retailmenot.com/view/gap.com,https://www.coupons.com/coupon-codes/gap,https://slickdeals.net/coupons/gap/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M003,Nike,nike.com,apparel,Y,,https://simplycodes.com/store/nike.com,https://www.retailmenot.com/view/nike.com,https://www.coupons.com/coupon-codes/nike,https://slickdeals.net/coupons/nike/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M004,Adidas,adidas.com,apparel,Y,,https://simplycodes.com/store/adidas.com-us,https://www.retailmenot.com/view/adidas.com,https://www.coupons.com/coupon-codes/adidas,https://slickdeals.net/coupons/adidas/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M005,Levi's,levi.com,apparel,Y,,https://simplycodes.com/store/levi.com,https://www.retailmenot.com/view/levi.com,https://www.coupons.com/coupon-codes/levis,https://slickdeals.net/coupons/levis/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M006,American Eagle,ae.com,apparel,Y,,https://simplycodes.com/store/ae.com,https://www.retailmenot.com/view/ae.com,https://www.coupons.com/coupon-codes/american-eagle-outfitters,https://slickdeals.net/coupons/american-eagle/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M007,J.Crew,jcrew.com,apparel,Y,,https://simplycodes.com/store/jcrew.com,https://www.retailmenot.com/view/jcrew.com,https://www.coupons.com/coupon-codes/j-crew,https://slickdeals.net/coupons/j-crew/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M008,Kohl's,kohls.com,apparel,Y,,https://simplycodes.com/store/kohls.com,https://www.retailmenot.com/view/kohls.com,https://www.coupons.com/coupon-codes/kohls,https://slickdeals.net/coupons/kohls/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M009,Sephora,sephora.com,beauty,Y,,https://simplycodes.com/store/sephora.com,https://www.retailmenot.com/view/sephora.com,https://www.coupons.com/coupon-codes/sephora,https://slickdeals.net/coupons/sephora/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M010,Ulta Beauty,ulta.com,beauty,Y,,https://simplycodes.com/store/ulta.com,https://www.retailmenot.com/view/ulta.com,https://www.coupons.com/coupon-codes/ulta,https://slickdeals.net/coupons/ulta-beauty/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M011,e.l.f. Cosmetics,elfcosmetics.com,beauty,Y,,https://simplycodes.com/store/elfcosmetics.com,https://www.retailmenot.com/view/elfcosmetics.com,https://www.coupons.com/coupon-codes/e-l-f-cosmetics,https://slickdeals.net/coupons/e-l-f-cosmetics/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M012,MAC Cosmetics,maccosmetics.com,beauty,Y,,https://simplycodes.com/store/maccosmetics.com,https://www.retailmenot.com/view/maccosmetics.com,https://www.coupons.com/coupon-codes/mac-cosmetics,https://slickdeals.net/coupons/mac-cosmetics/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M013,Clinique,clinique.com,beauty,Y,,https://simplycodes.com/store/clinique.com,https://www.retailmenot.com/view/clinique.com,https://www.coupons.com/coupon-codes/clinique,https://slickdeals.net/coupons/clinique/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M014,Dermstore,dermstore.com,beauty,Y,,https://simplycodes.com/store/dermstore.com,https://www.retailmenot.com/view/dermstore.com,https://www.coupons.com/coupon-codes/dermstore,https://slickdeals.net/coupons/dermstore/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M015,Bath & Body Works,bathandbodyworks.com,beauty,Y,,https://simplycodes.com/store/bathandbodyworks.com,https://www.retailmenot.com/view/bathandbodyworks.com,https://www.coupons.com/coupon-codes/bath-and-body-works,https://slickdeals.net/coupons/bath-and-body-works/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M016,Glossier,glossier.com,beauty,Y,,https://simplycodes.com/store/glossier.com,https://www.retailmenot.com/view/glossier.com,https://www.coupons.com/coupon-codes/glossier,https://slickdeals.net/coupons/glossier/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M017,Best Buy,bestbuy.com,electronics,Y,,https://simplycodes.com/store/bestbuy.com,https://www.retailmenot.com/view/bestbuy.com,https://www.coupons.com/coupon-codes/best-buy,https://slickdeals.net/coupons/best-buy/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M018,Dell,dell.com,electronics,Y,,https://simplycodes.com/store/dell.com,https://www.retailmenot.com/view/dell.com,https://www.coupons.com/coupon-codes/dell,https://slickdeals.net/coupons/dell/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M019,Lenovo,lenovo.com,electronics,Y,,https://simplycodes.com/store/lenovo.com-us-en,https://www.retailmenot.com/view/lenovo.com,https://www.coupons.com/coupon-codes/lenovo,https://slickdeals.net/coupons/lenovo/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M020,HP,hp.com,electronics,Y,,https://simplycodes.com/store/hp.com-us-en,https://www.retailmenot.com/view/hp.com,https://www.coupons.com/coupon-codes/hp,https://slickdeals.net/coupons/hp/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M021,Samsung,samsung.com,electronics,Y,,https://simplycodes.com/store/samsung.com,https://www.retailmenot.com/view/samsung.com,https://www.coupons.com/coupon-codes/samsung,https://slickdeals.net/coupons/samsung/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M022,Newegg,newegg.com,electronics,Y,,https://simplycodes.com/store/newegg.com,https://www.retailmenot.com/view/newegg.com,https://www.coupons.com/coupon-codes/newegg,https://slickdeals.net/coupons/newegg/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M023,B&H Photo,bhphotovideo.com,electronics,Y,,https://simplycodes.com/store/bhphotovideo.com,https://www.retailmenot.com/view/bhphotovideo.com,https://www.coupons.com/coupon-codes/bh-photo-video,https://slickdeals.net/coupons/bh-photo-video/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M024,Logitech,logitech.com,electronics,Y,,https://simplycodes.com/store/logitech.com-en-us,https://www.retailmenot.com/view/logitech.com,https://www.coupons.com/coupon-codes/logitech,https://slickdeals.net/coupons/logitech/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M025,Wayfair,wayfair.com,home,Y,,https://simplycodes.com/store/wayfair.com,https://www.retailmenot.com/view/wayfair.com,https://www.coupons.com/coupon-codes/wayfair,https://slickdeals.net/coupons/wayfair/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M026,Target,target.com,home,Y,,https://simplycodes.com/store/target.com,https://www.retailmenot.com/view/target.com,https://www.coupons.com/coupon-codes/target,https://slickdeals.net/coupons/target/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M027,Pottery Barn,potterybarn.com,home,Y,,https://simplycodes.com/store/potterybarn.com,https://www.retailmenot.com/view/potterybarn.com,https://www.coupons.com/coupon-codes/pottery-barn,https://slickdeals.net/coupons/pottery-barn/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M028,West Elm,westelm.com,home,Y,,https://simplycodes.com/store/westelm.com,https://www.retailmenot.com/view/westelm.com,https://www.coupons.com/coupon-codes/west-elm,https://slickdeals.net/coupons/west-elm/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M029,Home Depot,homedepot.com,home,Y,,https://simplycodes.com/store/homedepot.com,https://www.retailmenot.com/view/homedepot.com,https://www.coupons.com/coupon-codes/homedepot,https://slickdeals.net/coupons/home-depot/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M030,Lowe's,lowes.com,home,Y,,https://simplycodes.com/store/lowes.com,https://www.retailmenot.com/view/lowes.com,https://www.coupons.com/coupon-codes/lowes,https://slickdeals.net/coupons/lowes/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M031,Crate & Barrel,crateandbarrel.com,home,Y,,https://simplycodes.com/store/crateandbarrel.com,https://www.retailmenot.com/view/crateandbarrel.com,https://www.coupons.com/coupon-codes/crate-and-barrel,https://slickdeals.net/coupons/crate-and-barrel/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M032,Brooklinen,brooklinen.com,home,Y,,https://simplycodes.com/store/brooklinen.com,https://www.retailmenot.com/view/brooklinen.com,https://www.coupons.com/coupon-codes/brooklinen,https://slickdeals.net/coupons/brooklinen/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M033,DoorDash,doordash.com,food_delivery,Y,,https://simplycodes.com/store/doordash.com,https://www.retailmenot.com/view/doordash.com,https://www.coupons.com/coupon-codes/doordash,https://slickdeals.net/coupons/doordash/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M034,Uber Eats,ubereats.com,food_delivery,Y,,https://simplycodes.com/store/ubereats.com,https://www.retailmenot.com/view/ubereats.com,https://www.coupons.com/coupon-codes/uber-eats,https://slickdeals.net/coupons/uber-eats/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M035,Grubhub,grubhub.com,food_delivery,Y,,https://simplycodes.com/store/grubhub.com,https://www.retailmenot.com/view/grubhub.com,https://www.coupons.com/coupon-codes/grubhub,https://slickdeals.net/coupons/grubhub/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M036,Instacart,instacart.com,food_delivery,Y,,https://simplycodes.com/store/instacart.com,https://www.retailmenot.com/view/instacart.com,https://www.coupons.com/coupon-codes/instacart,https://slickdeals.net/coupons/instacart/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M037,HelloFresh,hellofresh.com,food_delivery,Y,,https://simplycodes.com/store/hellofresh.com,https://www.retailmenot.com/view/hellofresh.com,https://www.coupons.com/coupon-codes/hellofresh,https://slickdeals.net/coupons/hellofresh/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M038,Factor,factor75.com,food_delivery,Y,,https://simplycodes.com/store/factor75.com,https://www.retailmenot.com/view/factor75.com,https://www.coupons.com/coupon-codes/factor,https://slickdeals.net/coupons/factor/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M039,Papa John's,papajohns.com,food_delivery,Y,,https://simplycodes.com/store/papajohns.com,https://www.retailmenot.com/view/papajohns.com,https://www.coupons.com/coupon-codes/papa-johns,https://slickdeals.net/coupons/papa-johns/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M040,Domino's,dominos.com,food_delivery,Y,,https://simplycodes.com/store/dominos.com,https://www.retailmenot.com/view/dominos.com,https://www.coupons.com/coupon-codes/dominos,https://slickdeals.net/coupons/dominos/,"confirmed: simplycodes, couponscom; best guess, unchecked: retailmenot, slickdeals"
+M041,Expedia,expedia.com,travel_and_services,Y,,https://simplycodes.com/store/expedia.com,https://www.retailmenot.com/view/expedia.com,https://www.coupons.com/coupon-codes/expedia,https://slickdeals.net/coupons/expedia/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M042,Hotels.com,hotels.com,travel_and_services,Y,,https://simplycodes.com/store/hotels.com,https://www.retailmenot.com/view/hotels.com,https://www.coupons.com/coupon-codes/hotels-com,https://slickdeals.net/coupons/hotels-com/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M043,Booking.com,booking.com,travel_and_services,Y,,https://simplycodes.com/store/booking.com,https://www.retailmenot.com/view/booking.com,https://www.coupons.com/coupon-codes/booking-com,https://slickdeals.net/coupons/booking-com/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M044,Priceline,priceline.com,travel_and_services,Y,,https://simplycodes.com/store/priceline.com,https://www.retailmenot.com/view/priceline.com,https://www.coupons.com/coupon-codes/priceline,https://slickdeals.net/coupons/priceline/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M045,Turo,turo.com,travel_and_services,Y,,https://simplycodes.com/store/turo.com,https://www.retailmenot.com/view/turo.com,https://www.coupons.com/coupon-codes/turo,https://slickdeals.net/coupons/turo/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M046,Vistaprint,vistaprint.com,travel_and_services,Y,,https://simplycodes.com/store/vistaprint.com,https://www.retailmenot.com/view/vistaprint.com,https://www.coupons.com/coupon-codes/vistaprint,https://slickdeals.net/coupons/vistaprint/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M047,Shutterfly,shutterfly.com,travel_and_services,Y,,https://simplycodes.com/store/shutterfly.com,https://www.retailmenot.com/view/shutterfly.com,https://www.coupons.com/coupon-codes/shutterfly,https://slickdeals.net/coupons/shutterfly/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"
+M048,Chewy,chewy.com,travel_and_services,Y,,https://simplycodes.com/store/chewy.com,https://www.retailmenot.com/view/chewy.com,https://www.coupons.com/coupon-codes/chewy,https://slickdeals.net/coupons/chewy/,"confirmed: simplycodes; best guess, unchecked: retailmenot, couponscom, slickdeals"

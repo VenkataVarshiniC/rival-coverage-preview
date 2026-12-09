@@ -10,11 +10,13 @@ panel = list(csv.DictReader(open(root.parent / "data" / "merchant_panel.csv")))
 (root / "data" / "merchant_panel.csv").write_text((root.parent / "data" / "merchant_panel.csv").read_text())
 rows, tz = [], dt.timezone(dt.timedelta(hours=-5))
 
-def add(m, src, ts, lt, code="", st="active", badge="NA"):
+def add(m, src, ts, lt, code="", st="active", badge="NA", scope=""):
+    if lt == "code" and not scope:
+        scope = random.choice(["public"] * 8 + ["restricted", "unique"])
     rows.append(dict(obs_id=f"O{len(rows)+1:04d}", merchant_id=m, source=src,
                      collected_at=ts.isoformat(timespec="minutes"), page_url=f"https://example.invalid/{src}/{m}",
                      listing_type=lt, code_raw=code, offer_text="synthetic", listing_status=st,
-                     rival_verified_badge=badge, notes="SYNTHETIC"))
+                     rival_verified_badge=badge, code_scope=scope, notes="SYNTHETIC"))
 
 for p in panel:
     m = p["merchant_id"]

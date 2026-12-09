@@ -1,6 +1,6 @@
 # Rival coverage, preview reading: method
 
-**Author:** varshii · **Status:** draft protocol, written before any data was collected · **Version:** 1.0
+**Author:** varshii · **Status:** draft protocol, written before any data was collected · **Version:** 1.1
 
 ## 1. Question
 
@@ -37,7 +37,7 @@ Honey is left out because its codes appear mostly inside its browser extension, 
 
 For each merchant:
 
-1. Open the SimplyCodes page and each rival page **in the same sitting**. All must fall within 24 hours. Paste each page URL into the panel's `*_page_url` column.
+1. Open the SimplyCodes page and each rival page **in the same sitting**. All must fall within 24 hours. The panel's `*_page_url` columns already hold a link for each site. SimplyCodes links were all confirmed. For the others, `links_note` says which are best guesses. If a link is wrong, find the store page by searching that site and correct the URL in the panel. Only log `no_page` after a search on that site turns up nothing.
 2. Log **one row per listing** in `data/codes_log.csv`. Record every listing on the page, not only the ones that look good.
 3. If a page has no listings, log one row with `listing_type = none`. If the merchant has no page on that site, log one row with `listing_type = no_page`. This records that you checked.
 4. Take a full-page screenshot of every page. Save it as `screenshots/<merchant_id>_<source>_<YYYYMMDD>.png`.
@@ -56,8 +56,17 @@ For each merchant:
 | `code_raw` | The code exactly as shown (required when `listing_type = code`) |
 | `offer_text` | The offer as shown, e.g. "20% off sitewide" |
 | `listing_status` | `active`, `expired` (site marks it expired), `unclear` |
+| `code_scope` | `public` (anyone can use it), `restricted` (one shared code, but only for members, app users, new customers, students and so on), `unique` (single-use, referral or personal code generated for one person). See 4.1 |
 | `rival_verified_badge` | `Y` or `N` if the rival shows a "verified"/"tested" badge, `NA` for SimplyCodes |
 | `notes` | Anything unusual |
+
+### 4.1 Restricted and unique codes
+
+Some listings are codes generated for one person, such as a long random members-only code like `MPVR8R9CZ13N`. These codes cannot appear on another site, so they could never match and would push the share down unfairly.
+
+- **How to tell:** reload the page in a private window, or reveal it again later. If the code changes, or the listing says single-use, referral or "your code", it's `unique`. If everyone sees the same string, it's `public` or `restricted`.
+- **Unique codes are logged but not graded.** On rival sites they count on the ungradable line ("single-use or personal code"). On SimplyCodes they are counted separately.
+- **Restricted codes are graded** like public ones, because the same string can appear on several sites. The notebook reports how many there were.
 
 Tip: you can import the CSV into Google Sheets to collect, then export it back to CSV. Keep the column names unchanged.
 
@@ -67,6 +76,7 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 2. **Out of scope:** `deal` listings have no code. They are counted, not graded.
 3. **Ungradable**, reported on a separate line with the reason:
    - `hidden`: the code was not revealed
+   - `code_scope = unique`: single-use or personal code (see 4.1)
    - listed as `expired` by the rival
    - status `unclear`
    - no SimplyCodes snapshot of that merchant within 24 hours
@@ -91,7 +101,7 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 
 | Date | What changed | Why |
 |---|---|---|
-| | | |
+| 2026-12-09 | Added `code_scope` column and the rule for unique codes (4.1). Prefilled store links in the panel | The first merchant (Old Navy) showed a members-only personal code, before any analysis was run |
 
 ## 9. How to re-run
 

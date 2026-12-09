@@ -49,6 +49,7 @@ The bootstrap seed is fixed, so the same files always give the same reading.
 - **Hand collection only.** No scrapers or automation, following PRJ-27's rule and the sites' terms. Every listing is logged with its URL and timestamp and backed by a screenshot.
 - **Unit = unique (merchant, code).** A code listed on two rival sites counts once in the pooled number.
 - **Ungradable codes are reported separately.** Hidden, expired and unclear codes, and codes without a SimplyCodes snapshot within 24 hours, are counted on their own line and never folded into the headline.
+- **Personal codes are kept out of the match.** Single-use, referral and member-specific codes can't appear on two sites, so they are logged but reported on the ungradable line. Shared members-only or app-only codes are still graded (see method 4.1).
 - **Cluster bootstrap by merchant.** Codes from the same store are correlated, so a code-level interval (Wilson, shown for comparison) would be too narrow.
 - **Small results get reported too.** The number is published with its interval whatever it turns out to be.
 
