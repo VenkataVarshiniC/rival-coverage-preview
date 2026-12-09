@@ -66,4 +66,4 @@ demo/                     synthetic data generator + demo chart
 
 ## About
 
-By varshii ([@VenkataVarshiniC](https://github.com/VenkataVarshiniC)), a business and data analyst. This is an independent project and is not affiliated with Product.ai or SimplyCodes. It uses only publicly visible information.
+By Venkata Varshini Chilukamarri ([@VenkataVarshiniC](https://github.com/VenkataVarshiniC)), a business and data analyst. This is an independent project and is not affiliated with Product.ai or SimplyCodes. It uses only publicly visible information.
