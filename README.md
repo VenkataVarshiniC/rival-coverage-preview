@@ -1,0 +1,69 @@
+# Rival coverage: a public-data preview
+
+**Question:** Of the promo codes that rival coupon sites list for a merchant, what share does [SimplyCodes](https://simplycodes.com) also list at the same time?
+
+This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). Product.ai says it has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
+
+> **Status:** protocol and analysis are finished and tested on synthetic data. Real data collection has not started. Results will appear in the next section.
+
+## Result
+
+_Not yet collected._ The dated number, its 95% interval, and the one-page write-up will go here.
+
+## What this measures, and what it doesn't
+
+| | This preview | Full PRJ-27 |
+|---|---|---|
+| Codes | Hand-collected from public rival pages | Hand-collected from public rival pages |
+| "SimplyCodes serves it" | Listed on SimplyCodes' public page within 24 hours | Matched against Product.ai's verdict file |
+| "Working" | **Not measured.** Rival "verified" badges are used only as a sensitivity check | Confirmed by the verification file |
+| Panel | 48 well-known US merchants (convenience sample) | About 500 merchants, panel frozen by Product.ai |
+
+A low share is **not automatically bad for SimplyCodes**. A missing code may be one it tested and rejected. That is why the full study needs the verification file. This preview gives a first, transparent reading and a method that can be re-run.
+
+## How to review this in 5 minutes
+
+1. **[method.md](method.md):** the question, sources, collection rules, grading rules, statistics and reporting rules. It was written before collection, so the analysis can't be fitted to the result afterwards.
+2. **[analysis.ipynb](analysis.ipynb):** checks the log for errors, then grades each rival code, matches it against SimplyCodes and computes the reading with merchant-level bootstrap error bars.
+3. **[demo/synthetic_demo_chart.png](demo/synthetic_demo_chart.png):** what the output looks like, made from **fake** data only.
+
+![Synthetic demo output (fake data)](demo/synthetic_demo_chart.png)
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt
+
+# Demo on fake data (works now)
+python demo/make_synthetic_data.py
+DATA_DIR=demo/data OUT_DIR=demo/outputs jupyter nbconvert --to notebook --execute analysis.ipynb --output demo/outputs/analysis_demo.ipynb
+
+# Real data (after collection)
+jupyter nbconvert --to notebook --execute --inplace analysis.ipynb   # outputs/ holds headline.json, CSVs and the chart
+```
+
+The bootstrap seed is fixed, so the same files always give the same reading.
+
+## Key design decisions
+
+- **Hand collection only.** No scrapers or automation, following PRJ-27's rule and the sites' terms. Every listing is logged with its URL and timestamp and backed by a screenshot.
+- **Unit = unique (merchant, code).** A code listed on two rival sites counts once in the pooled number.
+- **Ungradable codes are reported separately.** Hidden, expired and unclear codes, and codes without a SimplyCodes snapshot within 24 hours, are counted on their own line and never folded into the headline.
+- **Cluster bootstrap by merchant.** Codes from the same store are correlated, so a code-level interval (Wilson, shown for comparison) would be too narrow.
+- **Small results get reported too.** The number is published with its interval whatever it turns out to be.
+
+## Repository map
+
+```
+method.md                 protocol (read first)
+analysis.ipynb            validation + analysis
+data/merchant_panel.csv   48 merchants, 6 categories
+data/codes_log.csv        collection log (one row per listing)
+screenshots/              page captures backing each log row
+writeup_template.md       one-page write-up, filled after analysis
+demo/                     synthetic data generator + demo chart
+```
+
+## About
+
+By varshii ([@VenkataVarshiniC](https://github.com/VenkataVarshiniC)), a business and data analyst. This is an independent project and is not affiliated with Product.ai or SimplyCodes. It uses only publicly visible information.
