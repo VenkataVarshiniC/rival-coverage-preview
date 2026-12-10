@@ -1,6 +1,6 @@
 # Rival coverage, preview reading: method
 
-**Author:** varshii · **Status:** draft protocol, written before any data was collected · **Version:** 1.1
+**Author:** varshii · **Status:** draft protocol, written before any data was collected · **Version:** 1.2
 
 ## 1. Question
 
@@ -102,6 +102,7 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 | Date | What changed | Why |
 |---|---|---|
 | 2026-12-09 | Added `code_scope` column and the rule for unique codes (4.1). Prefilled store links in the panel | The first merchant (Old Navy) showed a members-only personal code, before any analysis was run |
+| 2026-12-10 | Round 1 (this preview reading) uses 18 of the 48 merchants, 3 per category, drawn at random before any collection with Python `random.Random(20261209).sample(merchants_in_category, 3)`, categories in alphabetical order and merchants in `merchant_id` order. They are marked `in_round_1 = Y` in the panel. The other 30 stay in the panel (`in_panel = Y`) for a later round and are not exclusions. The analysis will restrict to `in_round_1 = Y` | One person collecting by hand. 48 merchants × 4 sites is about 8 hours, so the full panel is split into rounds. The draw is random and recorded before collection, so the subset cannot be fitted to the result |
 
 ## 9. How to re-run
 
