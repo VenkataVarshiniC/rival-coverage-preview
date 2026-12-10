@@ -4,7 +4,7 @@
 
 This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). Product.ai says it has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
 
-> **Status:** protocol and analysis are finished and tested on synthetic data. Real data collection has not started. Results will appear in the next section.
+> **Status:** protocol and analysis are finished and tested on synthetic data. Round 1 (18 of the 48 merchants, 3 per category, drawn at random and committed before collection) is being hand-collected now. Results will appear in the next section.
 
 ## Result
 
@@ -17,7 +17,7 @@ _Not yet collected._ The dated number, its 95% interval, and the one-page write-
 | Codes | Hand-collected from public rival pages | Hand-collected from public rival pages |
 | "SimplyCodes serves it" | Listed on SimplyCodes' public page within 24 hours | Matched against Product.ai's verdict file |
 | "Working" | **Not measured.** Rival "verified" badges are used only as a sensitivity check | Confirmed by the verification file |
-| Panel | 48 well-known US merchants (convenience sample) | About 500 merchants, panel frozen by Product.ai |
+| Panel | 48 well-known US merchants (convenience sample); round 1 = random 18 | About 500 merchants, panel frozen by Product.ai |
 
 A low share is **not automatically bad for SimplyCodes**. A missing code may be one it tested and rejected. That is why the full study needs the verification file. This preview gives a first, transparent reading and a method that can be re-run.
 
@@ -25,7 +25,7 @@ A low share is **not automatically bad for SimplyCodes**. A missing code may be 
 
 1. **[method.md](method.md):** the question, sources, collection rules, grading rules, statistics and reporting rules. It was written before collection, so the analysis can't be fitted to the result afterwards.
 2. **[analysis.ipynb](analysis.ipynb):** checks the log for errors, then grades each rival code, matches it against SimplyCodes and computes the reading with merchant-level bootstrap error bars.
-3. **[demo/synthetic_demo_chart.png](demo/synthetic_demo_chart.png):** what the output looks like, made from **fake** data only.
+3. **[demo/synthetic_demo_chart.png](demo/synthetic_demo_chart.png):** what the output looks like, made from **fake** data only. The chart is labelled SYNTHETIC and says nothing about SimplyCodes.
 
 ![Synthetic demo output (fake data)](demo/synthetic_demo_chart.png)
 
@@ -58,7 +58,7 @@ The bootstrap seed is fixed, so the same files always give the same reading.
 ```
 method.md                 protocol (read first)
 analysis.ipynb            validation + analysis
-data/merchant_panel.csv   48 merchants, 6 categories
+data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 marks round 1
 data/codes_log.csv        collection log (one row per listing)
 screenshots/              page captures backing each log row
 writeup_template.md       one-page write-up, filled after analysis
