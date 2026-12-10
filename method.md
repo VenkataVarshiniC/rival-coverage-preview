@@ -1,6 +1,6 @@
 # Rival coverage, preview reading: method
 
-**Author:** varshii · **Status:** draft protocol, written before any data was collected · **Version:** 1.2
+**Author:** Venkata Varshini Chilukamarri · **Status:** frozen protocol, committed before any data was collected · **Version:** 1.2
 
 ## 1. Question
 
@@ -25,7 +25,7 @@ Honey is left out because its codes appear mostly inside its browser extension, 
 
 ## 3. Merchant panel
 
-`data/merchant_panel.csv` has 48 well-known US merchants, 8 in each of 6 categories: apparel, beauty, electronics, home, food delivery, and travel and services.
+`data/merchant_panel.csv` has 48 well-known US merchants, 8 in each of 6 categories: apparel, beauty, electronics, home, food delivery, and travel and services. Round 1 covers a random 18 of them (`in_round_1 = Y`, see section 8).
 
 - This is a **convenience sample**, chosen because these merchants are well known and usually have codes. It is not a random sample of SimplyCodes' 500,000+ merchants. Results describe this panel only.
 - Freeze the panel before collecting. If a merchant must be dropped, set `in_panel` to `N` and write the reason in `exclusion_reason`, for example "merchant site down for the whole window". Never drop a merchant because of its result.
@@ -108,5 +108,5 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 
 1. Put `merchant_panel.csv` and `codes_log.csv` in `data/`.
 2. `pip install pandas numpy matplotlib jupyter`
-3. Open `analysis.ipynb` and run all cells. The notebook stops with a list of errors if the log is malformed.
+3. Open `analysis.ipynb` and run all cells. It analyses round 1 by default; set `ROUND=all` to use every merchant with `in_panel = Y`. The notebook stops with a list of errors if the log is malformed.
 4. Outputs appear in `outputs/`: `headline.json`, `coverage_by_rival.csv`, `coverage_by_category.csv`, `ungradable_by_reason.csv`, `rival_code_table.csv` and `rival_coverage.png`. The fixed seed makes the reading reproduce exactly.
