@@ -2,7 +2,7 @@
 
 *varshii · data collected <start> to <end> · [method](method.md) · [data](data/)*
 
-**The number:** SimplyCodes listed **__%** of the active promo codes that RetailMeNot, Coupons.com and Slickdeals listed (95% CI __% to __%), across __ unique codes at __ merchants.
+**The number:** SimplyCodes listed **__%** of the active promo codes that RetailMeNot and Coupons.com listed (Slickdeals dropped for round 1a, see method section 8) (95% CI __% to __%), across __ unique codes at __ merchants.
 
 **What it means:** <2 or 3 sentences. Remember that "listed on both" is not "works on both". A missing code may be one SimplyCodes tested and rejected.>
 

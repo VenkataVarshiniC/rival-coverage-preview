@@ -4,7 +4,7 @@
 
 This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). Product.ai says it has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
 
-> **Status:** protocol and analysis are finished and tested on synthetic data. Mini round 1a (6 merchants, one per category, taken from a random draw committed before collection) is being hand-collected now. Results will appear in the next section.
+> **Status:** protocol and analysis are finished and tested on synthetic data. Mini round 1a (6 merchants, one per category, taken from a random draw committed before collection) is being hand-collected now, against RetailMeNot and Coupons.com (Slickdeals was dropped for this round because its store coupon pages no longer load; see the method's deviations log). Results will appear in the next section.
 
 ## Result
 

@@ -19,7 +19,7 @@ It does **not** show whether any code works at checkout. A code SimplyCodes leav
 | Reference | SimplyCodes | `simplycodes` |
 | Rival | RetailMeNot | `retailmenot` |
 | Rival | Coupons.com | `couponscom` |
-| Rival | Slickdeals | `slickdeals` |
+| Rival | Slickdeals (not collected in round 1a, see section 8) | `slickdeals` |
 
 Honey is left out because its codes appear mostly inside its browser extension, not on public pages. If the rival set changes, update this table and `RIVALS` in the notebook before collecting.
 
@@ -104,6 +104,7 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 | 2026-12-09 | Added `code_scope` column and the rule for unique codes (4.1). Prefilled store links in the panel | The first merchant (Old Navy) showed a members-only personal code, before any analysis was run |
 | 2026-12-10 | Round 1 (this preview reading) uses 18 of the 48 merchants, 3 per category, drawn at random before any collection with Python `random.Random(20261209).sample(merchants_in_category, 3)`, categories in alphabetical order and merchants in `merchant_id` order. They are marked `in_round_1 = Y` in the panel. The other 30 stay in the panel (`in_panel = Y`) for a later round and are not exclusions. The analysis will restrict to `in_round_1 = Y` | One person collecting by hand. 48 merchants × 4 sites is about 8 hours, so the full panel is split into rounds. The draw is random and recorded before collection, so the subset cannot be fitted to the result |
 | 2026-12-16 | Round 1 is cut to a mini round, `1a`: 6 merchants, one per category, before any collection. Each is the **first merchant drawn** in its category in the round-1 draw above (same seed and call), so no new choice was made: M005 Levi's, M014 Dermstore, M021 Samsung, M028 West Elm, M038 Factor, M044 Priceline. They are marked `in_round_1a = Y`. The analysis restricts to them by default. The other 12 round-1 merchants are not exclusions and can be collected later | Not enough collection time for 18 merchants. With only 6 merchant clusters, the bootstrap interval will be wide and the per-category breakdown is one merchant each, so it is reported as descriptive only |
+| 2026-12-16 | Slickdeals is dropped as a rival for mini round 1a. Round 1a compares SimplyCodes with RetailMeNot and Coupons.com only. The two Slickdeals rows already logged (Levi's, Dermstore, both `no_page`) stay in the log as an audit trail; Slickdeals was not collected for the other four merchants. No code was graded before this decision | During collection the panel's Slickdeals store-coupon URLs failed, and searching Slickdeals returned community deal posts rather than a store coupon list, so there was no page comparable to the other sites. Decided before any analysis was run on timestamped data |
 
 ## 9. How to re-run
 
