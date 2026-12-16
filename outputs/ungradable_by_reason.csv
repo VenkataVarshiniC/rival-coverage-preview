@@ -1,0 +1,4 @@
+grade,unique_codes
+ungradable: code not revealed,3
+ungradable: single-use or personal code,2
+ungradable: status unclear,3
