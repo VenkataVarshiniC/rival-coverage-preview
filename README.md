@@ -38,7 +38,10 @@ pip install -r requirements.txt
 python demo/make_synthetic_data.py
 DATA_DIR=demo/data OUT_DIR=demo/outputs jupyter nbconvert --to notebook --execute analysis.ipynb --output demo/outputs/analysis_demo.ipynb
 
-# Real data (after collection)
+# Real data (after collection): one command checks the log, runs the notebook and drafts outputs/FINDINGS.md
+python run_findings.py path/to/sheet_export.csv
+
+# Or run the notebook directly
 jupyter nbconvert --to notebook --execute --inplace analysis.ipynb   # outputs/ holds headline.json, CSVs and the chart
 ```
 
