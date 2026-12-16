@@ -25,7 +25,7 @@ Honey is left out because its codes appear mostly inside its browser extension, 
 
 ## 3. Merchant panel
 
-`data/merchant_panel.csv` has 48 well-known US merchants, 8 in each of 6 categories: apparel, beauty, electronics, home, food delivery, and travel and services. Round 1 covers a random 18 of them (`in_round_1 = Y`, see section 8).
+`data/merchant_panel.csv` has 48 well-known US merchants, 8 in each of 6 categories: apparel, beauty, electronics, home, food delivery, and travel and services. Round 1 drew a random 18 of them (`in_round_1 = Y`), and the mini round 1a collects 6 of those, one per category (`in_round_1a = Y`). See section 8.
 
 - This is a **convenience sample**, chosen because these merchants are well known and usually have codes. It is not a random sample of SimplyCodes' 500,000+ merchants. Results describe this panel only.
 - Freeze the panel before collecting. If a merchant must be dropped, set `in_panel` to `N` and write the reason in `exclusion_reason`, for example "merchant site down for the whole window". Never drop a merchant because of its result.
@@ -103,10 +103,11 @@ Tip: you can import the CSV into Google Sheets to collect, then export it back t
 |---|---|---|
 | 2026-12-09 | Added `code_scope` column and the rule for unique codes (4.1). Prefilled store links in the panel | The first merchant (Old Navy) showed a members-only personal code, before any analysis was run |
 | 2026-12-10 | Round 1 (this preview reading) uses 18 of the 48 merchants, 3 per category, drawn at random before any collection with Python `random.Random(20261209).sample(merchants_in_category, 3)`, categories in alphabetical order and merchants in `merchant_id` order. They are marked `in_round_1 = Y` in the panel. The other 30 stay in the panel (`in_panel = Y`) for a later round and are not exclusions. The analysis will restrict to `in_round_1 = Y` | One person collecting by hand. 48 merchants × 4 sites is about 8 hours, so the full panel is split into rounds. The draw is random and recorded before collection, so the subset cannot be fitted to the result |
+| 2026-12-16 | Round 1 is cut to a mini round, `1a`: 6 merchants, one per category, before any collection. Each is the **first merchant drawn** in its category in the round-1 draw above (same seed and call), so no new choice was made: M005 Levi's, M014 Dermstore, M021 Samsung, M028 West Elm, M038 Factor, M044 Priceline. They are marked `in_round_1a = Y`. The analysis restricts to them by default. The other 12 round-1 merchants are not exclusions and can be collected later | Not enough collection time for 18 merchants. With only 6 merchant clusters, the bootstrap interval will be wide and the per-category breakdown is one merchant each, so it is reported as descriptive only |
 
 ## 9. How to re-run
 
 1. Put `merchant_panel.csv` and `codes_log.csv` in `data/`.
 2. `pip install pandas numpy matplotlib jupyter`
-3. Open `analysis.ipynb` and run all cells. It analyses round 1 by default; set `ROUND=all` to use every merchant with `in_panel = Y`. The notebook stops with a list of errors if the log is malformed.
+3. Open `analysis.ipynb` and run all cells. It analyses mini round 1a by default; set `ROUND=1` for the 18-merchant round or `ROUND=all` for every merchant with `in_panel = Y`. The notebook stops with a list of errors if the log is malformed.
 4. Outputs appear in `outputs/`: `headline.json`, `coverage_by_rival.csv`, `coverage_by_category.csv`, `ungradable_by_reason.csv`, `rival_code_table.csv` and `rival_coverage.png`. The fixed seed makes the reading reproduce exactly.
