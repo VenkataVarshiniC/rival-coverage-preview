@@ -4,11 +4,15 @@
 
 This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). Product.ai says it has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
 
-> **Status:** protocol and analysis are finished and tested on synthetic data. Mini round 1a (6 merchants, one per category, taken from a random draw committed before collection) is being hand-collected now, against RetailMeNot and Coupons.com (Slickdeals was dropped for this round because its store coupon pages no longer load; see the method's deviations log). Results will appear in the next section.
+> **Status:** mini round 1a is collected and analysed (result below). Mini round 1a (6 merchants, one per category, taken from a random draw committed before collection) was hand-collected against RetailMeNot and Coupons.com (Slickdeals was dropped for this round because its store coupon pages no longer load; see the method's deviations log). Results will appear in the next section.
 
 ## Result
 
-_Not yet collected._ The dated number, its 95% interval, and the one-page write-up will go here.
+**Mini round 1a, collected 16 Dec 2026:** SimplyCodes listed **2 of 27** active promo codes that RetailMeNot and Coupons.com listed for the same merchants, **7.4%** (95% CI 0% to 17%, merchant-clustered bootstrap), across 5 merchants.
+
+- By rival, 1 of 17 RetailMeNot codes matched and 1 of 13 Coupons.com codes matched. The only matches were Samsung `199OFF` and West Elm `LDFH32W`.
+- Counted separately: 8 rival codes could not be graded (3 not revealed, 3 with unclear status, 2 personal or referral codes), and 23 listings were deals with no code.
+- **Limits:** there are only 6 merchants, so the interval is wide. "Listed" is not the same as "works". The Priceline SimplyCodes "Top codes" tab was not captured. Slickdeals was dropped for this round. Full details are in [writeup.md](writeup.md) and the deviations log in [method.md](method.md).
 
 ## What this measures, and what it doesn't
 

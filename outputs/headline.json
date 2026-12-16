@@ -1,0 +1,40 @@
+{
+  "question": "Share of rival-listed promo codes that SimplyCodes also lists",
+  "synthetic_demo_data": false,
+  "round": "1a",
+  "measure": "listed on both (not verified working)",
+  "collection_window": [
+    "2026-12-16",
+    "2026-12-16"
+  ],
+  "window_hours": 24,
+  "bootstrap": 10000,
+  "seed": 20261209,
+  "pooled": {
+    "codes": 27,
+    "merchants": 5,
+    "on_simplycodes": 2,
+    "share": 0.07407407407407407,
+    "ci95_low": 0.0,
+    "ci95_high": 0.17391304347826086,
+    "wilson_low": 0.020554221697383523,
+    "wilson_high": 0.2336997729073062
+  },
+  "ungradable_unique_codes": 8,
+  "deal_only_out_of_scope": 23,
+  "restricted_gradeable_codes": 7,
+  "simplycodes_unique_codes": 0,
+  "verified_badge_sensitivity": {
+    "codes": 12,
+    "merchants": 3,
+    "on_simplycodes": 1,
+    "share": 0.08333333333333333,
+    "ci95_low": 0.0,
+    "ci95_high": 0.3333333333333333,
+    "wilson_low": 0.014864709450773478,
+    "wilson_high": 0.35388592179859524
+  },
+  "merchants_analysed": 6,
+  "merchants_in_panel": 48,
+  "merchants_excluded": 0
+}
