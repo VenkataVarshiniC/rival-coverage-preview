@@ -4,7 +4,7 @@
 
 This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). Product.ai says it has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
 
-> **Status:** protocol and analysis are finished and tested on synthetic data. Round 1 (18 of the 48 merchants, 3 per category, drawn at random and committed before collection) is being hand-collected now. Results will appear in the next section.
+> **Status:** protocol and analysis are finished and tested on synthetic data. Mini round 1a (6 merchants, one per category, taken from a random draw committed before collection) is being hand-collected now. Results will appear in the next section.
 
 ## Result
 
@@ -17,7 +17,7 @@ _Not yet collected._ The dated number, its 95% interval, and the one-page write-
 | Codes | Hand-collected from public rival pages | Hand-collected from public rival pages |
 | "SimplyCodes serves it" | Listed on SimplyCodes' public page within 24 hours | Matched against Product.ai's verdict file |
 | "Working" | **Not measured.** Rival "verified" badges are used only as a sensitivity check | Confirmed by the verification file |
-| Panel | 48 well-known US merchants (convenience sample); round 1 = random 18 | About 500 merchants, panel frozen by Product.ai |
+| Panel | 48 well-known US merchants (convenience sample); mini round 1a = 6, one per category | About 500 merchants, panel frozen by Product.ai |
 
 A low share is **not automatically bad for SimplyCodes**. A missing code may be one it tested and rejected. That is why the full study needs the verification file. This preview gives a first, transparent reading and a method that can be re-run.
 
@@ -58,7 +58,7 @@ The bootstrap seed is fixed, so the same files always give the same reading.
 ```
 method.md                 protocol (read first)
 analysis.ipynb            validation + analysis
-data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 marks round 1
+data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 / in_round_1a mark rounds
 data/codes_log.csv        collection log (one row per listing)
 screenshots/              page captures backing each log row
 writeup_template.md       one-page write-up, filled after analysis
