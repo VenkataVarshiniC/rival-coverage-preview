@@ -44,9 +44,9 @@ A low share is **not automatically bad for SimplyCodes**. A missing code may be 
 
 1. **[method.md](method.md):** the question, sources, collection rules, grading rules, statistics and reporting rules. It was written before collection, so the analysis can't be fitted to the result afterwards.
 2. **[analysis.ipynb](analysis.ipynb):** checks the log for errors, then grades each rival code, matches it against SimplyCodes and computes the reading with merchant-level bootstrap error bars.
-3. **[demo/synthetic_demo_chart.png](demo/synthetic_demo_chart.png):** what the output looks like, made from **fake** data only. The chart is labelled SYNTHETIC and says nothing about SimplyCodes.
+3. **[outputs/rival_coverage.png](outputs/rival_coverage.png):** the result chart, made from the real round 1a log.
 
-![Synthetic demo output (fake data)](demo/synthetic_demo_chart.png)
+![Share of rival codes also listed on SimplyCodes, round 1a](outputs/rival_coverage.png)
 
 ## Reproduce
 
@@ -83,7 +83,7 @@ screenshots/              empty here; captures held privately, available on requ
 writeup.md                one-page write-up of mini round 1a
 outputs/                  headline.json, tables and chart from the notebook
 writeup_template.md       blank template for later rounds
-demo/                     synthetic data generator + demo chart
+demo/                     synthetic data generator (for testing the notebook)
 ```
 
 ## About
