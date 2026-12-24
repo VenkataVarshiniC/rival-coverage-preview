@@ -18,31 +18,35 @@ if bad:
     sys.exit(f"{len(bad)} of {len(rows)} rows still need still_listed and revisit_time: {', '.join(bad[:8])}")
 
 
-def lowest(group):
-    """Share confirmed still listed, counting every unclear code as if it were gone."""
-    return sum(r["still_listed"] == "yes" for r in group) / len(group)
+def count(group, answer):
+    return sum(r["still_listed"] == answer for r in group)
 
 
-def highest(group):
-    """Share still listed if every unclear code turned out to be listed."""
-    return sum(r["still_listed"] != "no" for r in group) / len(group)
+def share(group):
+    """Main number: yes / (yes + no)."""
+    return count(group, "yes") / (count(group, "yes") + count(group, "no"))
 
 
+settled = [r for r in rows if r["still_listed"] != "unclear"]
+if not settled:
+    sys.exit("Every row is unclear, so there is nothing to report.")
 clusters = defaultdict(list)
-for r in rows:
+for r in settled:
     clusters[r["merchant_id"]].append(r)
 names, rng = sorted(clusters), random.Random(20261209)
-boot = sorted(lowest([r for m in rng.choices(names, k=len(names)) for r in clusters[m]]) for _ in range(10_000))
+boot = sorted(share([r for m in rng.choices(names, k=len(names)) for r in clusters[m]]) for _ in range(10_000))
 
+yes, unclear = count(rows, "yes"), count(rows, "unclear")
 print("Codes added at the revisit, not counted:", len(everything) - len(rows))
 print("Answers:", dict(Counter(r["still_listed"] for r in rows)))
-print(f"Confirmed still listed: at least {lowest(rows):.1%} of {len(rows)} codes "
-      f"(at most {highest(rows):.0%}), {len(names)} merchants")
-print(f"95% bootstrap interval on the lower bound: {boot[249]:.0%} to {boot[9749]:.0%}")
-for field in ("source", "merchant"):
+print(f"Still listed: {yes} of {len(settled)} determined codes, {share(settled):.1%} "
+      f"(95% CI {boot[249]:.0%} to {boot[9749]:.0%}, {len(names)} merchants)")
+print(f"Counting the {unclear} undetermined codes either way: "
+      f"{yes / len(rows):.0%} to {(yes + unclear) / len(rows):.0%} of {len(rows)}")
+for field in ("source", "merchant", "badge_dec16"):
     print(f"\nBy {field} (description only)")
     groups = defaultdict(list)
     for r in rows:
-        groups[r[field]].append(r)
+        groups[r[field] or "not visible"].append(r)
     for name, g in groups.items():
-        print(f"  {name}: at least {sum(r['still_listed'] == 'yes' for r in g)} of {len(g)}")
+        print(f"  {name}: {count(g, 'yes')} yes, {count(g, 'no')} no, {count(g, 'unclear')} unclear")

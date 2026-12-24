@@ -33,21 +33,23 @@ A shopper's question is a fourth one: *this code worked today, so will it work n
 
 ## Pilot: the December 16 codes, a week later
 
-**At least 33 of 47 codes (70%) were still listed on the same page about a week later.** The other 14 could not be determined, so the true share is between 70% and 100%.
+**38 of 43 codes (88%) were still listed on the same page about a week later** (95% CI 77% to 100%). Another 4 codes could not be determined. Counting those either way gives 81% to 89% of all 47.
 
-| Site | Codes followed | Confirmed still listed | Not determined |
-|---|---|---|---|
-| SimplyCodes | 17 | 12 | 5 |
-| RetailMeNot | 17 | 12 | 5 |
-| Coupons.com | 13 | 9 | 4 |
-| **Total** | **47** | **33** | **14** |
+| Site | Codes followed | Still listed | Gone | Not determined |
+|---|---|---|---|---|
+| SimplyCodes | 17 | 14 | 1 | 2 |
+| RetailMeNot | 17 | 15 | 2 | 0 |
+| Coupons.com | 13 | 9 | 2 | 2 |
+| **Total** | **47** | **38** | **5** | **4** |
 
 - **What it covers:** codes this repo logged as active on 16 December 2026, revisited overnight on 23 to 24 December, at 6 stores.
-- **What it can't say:** whether any code was removed, or how the sites compare. The screenshots show only part of each page, so a missing code could not be confirmed as gone.
 - **Listed is not working.** No code was tested at checkout.
-- **Small sample:** resampling the 6 stores moves the 70% lower bound anywhere from 45% to 83%.
+- **Evidence:** 33 of the 38 "still listed" answers were checked against screenshots. The other 5, and all 5 "gone" answers, are the collector's report without a screenshot.
+- **Small sample:** the 5 gone codes are at only 2 stores, Dermstore and Priceline. The sites can't be ranked from this.
 
-The rules were written before the revisit, and the changes to them are logged in [revisit/method.md](revisit/method.md). Data: [revisit/revisit_log.csv](revisit/revisit_log.csv).
+**A pattern to test, not a finding:** on the two rival sites, all 4 codes that disappeared had carried a "verified" badge a week earlier. That is 4 of 13 badged codes, against 0 of 13 determined codes without a badge. Two of the 4 are the same Dermstore code on both sites, so this could easily be chance.
+
+The rules were written before the revisit, and the departures from them are logged in [revisit/method.md](revisit/method.md). Data: [revisit/revisit_log.csv](revisit/revisit_log.csv).
 
 ## Reproduce
 
