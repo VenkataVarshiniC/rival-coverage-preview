@@ -4,7 +4,16 @@
 
 This is a small, independent version of Product.ai's open mission [PRJ-27, "Measure how SimplyCodes stacks up against rival sites"](https://product.ai/join/missions/PRJ-27-simplycodes-working-code-rate-lift/). The PRJ-27 mission page says Product.ai has already measured two of its three coverage numbers, but not *rival coverage*. This project collects that number from public pages only, using a protocol written down before any data was collected.
 
-> **Status:** mini round 1a (6 merchants, one per category, from a random draw committed before collection) is collected and analysed. Rivals: RetailMeNot and Coupons.com. Slickdeals was dropped because its store coupon pages no longer load (see the deviations log in [method.md](method.md)).
+> **Status:** mini round 1a (6 merchants, one per category, from a random draw committed before collection) is collected and analysed, and its codes were revisited about a week later. Rivals: RetailMeNot and Coupons.com. Slickdeals was dropped because its store coupon pages no longer load (see the deviations log in [method.md](method.md)).
+
+## Results at a glance
+
+| Question | Result | Date |
+|---|---|---|
+| Does SimplyCodes list the codes its rivals list? | **2 of 27** (7.4%, 95% CI 0% to 17%) | 16 Dec 2026 |
+| Are the same codes still listed a week later? | **36 of 43** (84%, 95% CI 75% to 92%) | 23 to 24 Dec 2026 |
+
+Both are small pilots on 6 merchants, and both measure what is *listed*, not what works at checkout.
 
 ## Claim tested
 
@@ -40,15 +49,31 @@ Each row of `data/codes_log.csv` records the page URL and visit time. The page s
 
 A low share is **not automatically bad for SimplyCodes**. A missing code may be one it tested and rejected. That is why the full study needs the verification file. This preview gives a first, transparent reading and a method that can be re-run.
 
+## One week later: are the same codes still listed?
+
+I revisited the 47 codes that the three sites listed as active on 16 December, overnight on 23 to 24 December. **36 of the 43 codes I could determine (84%) were still listed** (95% CI 75% to 92%, merchant-clustered bootstrap).
+
+| Site | Codes followed | Still listed | Gone | Not determined |
+|---|---|---|---|---|
+| SimplyCodes | 17 | 12 | 3 | 2 |
+| RetailMeNot | 17 | 15 | 2 | 0 |
+| Coupons.com | 13 | 9 | 2 | 2 |
+| **Total** | **47** | **36** | **7** | **4** |
+
+- **Range:** counting the 4 undetermined codes either way gives 77% to 85% of all 47.
+- **Limit:** "listed" is not "works", and 6 merchants is too few to rank the sites. All 7 "gone" answers are my own report without a screenshot. 33 of the 36 "still listed" answers were checked against screenshots.
+- **See the data:** [Excel workbook](lifespan/revisit/revisit_results.xlsx) with a summary and every code, or the [CSV](lifespan/revisit/revisit_log.csv). The rules and what changed are in [lifespan/revisit/method.md](lifespan/revisit/method.md).
+
 ## Next question: how long does a working code keep working?
 
-[lifespan/](lifespan/) starts the follow-up. The closest public figure I found, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a small pilot: 36 of 43 codes (84%) were still listed about a week later, with 4 more not determined.
+The closest public figure I found, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. [lifespan/](lifespan/) has that check, two patterns from the revisit worth testing, and a design for the full study.
 
 ## How to review this in 5 minutes
 
 1. **[method.md](method.md):** the question, sources, collection rules, grading rules, statistics and reporting rules. It was written before collection, so the analysis can't be fitted to the result afterwards.
 2. **[analysis.ipynb](analysis.ipynb):** checks the log for errors, then grades each rival code, matches it against SimplyCodes and computes the reading with merchant-level bootstrap error bars.
 3. **[outputs/rival_coverage.png](outputs/rival_coverage.png):** the result chart, made from the real round 1a log.
+4. **[lifespan/revisit/revisit_results.xlsx](lifespan/revisit/revisit_results.xlsx):** the one-week revisit, code by code.
 
 ![Share of rival codes also listed on SimplyCodes, round 1a](outputs/rival_coverage.png)
 
@@ -84,7 +109,7 @@ analysis.ipynb            validation + analysis
 data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 / in_round_1a mark rounds
 data/codes_log.csv        collection log (one row per listing)
 screenshots/              empty here; captures held privately, available on request
-lifespan/                 follow-up: how long codes last, and the one-week revisit
+lifespan/                 follow-up: how long codes last, the one-week revisit and its Excel workbook
 writeup.md                one-page write-up of mini round 1a
 outputs/                  headline.json, tables and chart from the notebook
 writeup_template.md       blank template for later rounds
