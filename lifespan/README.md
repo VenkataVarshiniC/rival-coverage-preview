@@ -33,18 +33,18 @@ A shopper's question is a fourth one: *this code worked today, so will it work n
 
 ## Pilot: the December 16 codes, a week later
 
-**38 of 43 codes (88%) were still listed on the same page about a week later** (95% CI 77% to 100%). Another 4 codes could not be determined. Counting those either way gives 81% to 89% of all 47.
+**37 of 42 codes (88%) were still listed on the same page about a week later** (95% CI 77% to 100%). Another 5 codes could not be determined. Counting those either way gives 79% to 89% of all 47.
 
 | Site | Codes followed | Still listed | Gone | Not determined |
 |---|---|---|---|---|
-| SimplyCodes | 17 | 14 | 1 | 2 |
+| SimplyCodes | 17 | 13 | 1 | 3 |
 | RetailMeNot | 17 | 15 | 2 | 0 |
 | Coupons.com | 13 | 9 | 2 | 2 |
-| **Total** | **47** | **38** | **5** | **4** |
+| **Total** | **47** | **37** | **5** | **5** |
 
 - **What it covers:** codes this repo logged as active on 16 December 2026, revisited overnight on 23 to 24 December, at 6 stores.
 - **Listed is not working.** No code was tested at checkout.
-- **Evidence:** 33 of the 38 "still listed" answers were checked against screenshots. The other 5, and all 5 "gone" answers, are the collector's report without a screenshot.
+- **Evidence:** 33 of the 37 "still listed" answers were checked against screenshots. The other 4, and all 5 "gone" answers, are the collector's report without a screenshot.
 - **Small sample:** the 5 gone codes are at only 2 stores, Dermstore and Priceline. The sites can't be ranked from this.
 
 **A pattern to test, not a finding:** on the two rival sites, all 4 codes that disappeared had carried a "verified" badge a week earlier. That is 4 of 13 badged codes, against 0 of 13 determined codes without a badge. Two of the 4 are the same Dermstore code on both sites, so this could easily be chance.

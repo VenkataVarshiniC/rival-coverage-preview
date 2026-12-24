@@ -44,7 +44,7 @@ All 47 rows in `data/codes_log.csv` that are a visible code, marked active and n
 | Date | What changed | Why |
 |---|---|---|
 | 2026-12-24 | The first pass left 14 of 47 codes `unclear`, so those 14 got a second look the same night | The first screenshots show only part of each page, so a code that wasn't visible couldn't be called gone |
-| 2026-12-24 | The second look has no screenshots. Its 10 yes or no answers are the collector's own report, and `revisit_time` is when the answers were sent (00:28 Eastern) | Screenshots were not taken. All 5 `no` answers come from this second look |
-| 2026-12-24 | 4 codes stay `unclear` | West Elm on SimplyCodes: the 2 codes could not be found, and were left undetermined. Factor on Coupons.com: the page gave an error |
+| 2026-12-24 | The second look has no screenshots. Its 9 yes or no answers are the collector's own report, and `revisit_time` is when the answers were sent (00:28 Eastern) | Screenshots were not taken. All 5 `no` answers come from this second look |
+| 2026-12-24 | 5 codes stay `unclear` | West Elm on SimplyCodes: the 2 codes could not be found, and were left undetermined. Factor on Coupons.com: the page gave an error for its 2 codes. Samsung on SimplyCodes: PAYPAL100 was first reported as found, then corrected, because the code seen was PAYPAL75 |
 
 The 33 `yes` answers from the first pass were checked against its 19 screenshots. Those are held privately, because they show third-party pages and one shows what look like personal referral codes.
