@@ -31,15 +31,29 @@ A shopper's question is a fourth one: *this code worked today, so will it work n
 4. Estimate the share still working after 1, 7, 14 and 30 days with a survival curve, with intervals grouped by store.
 5. Check whether codes that get retested often differ from codes that don't.
 
-## Pilot: revisiting the December 16 codes
+## Pilot: the December 16 codes, a week later
 
-[revisit/](revisit/) holds a second-snapshot test on this repo's own log: 47 active codes on 13 store pages, with [rules](revisit/method.md) written before the revisit. **Not collected yet.** It measures how long codes stay *listed*, not whether they work.
+**At least 33 of 47 codes (70%) were still listed on the same page about a week later.** The other 14 could not be determined, so the true share is between 70% and 100%.
+
+| Site | Codes followed | Confirmed still listed | Not determined |
+|---|---|---|---|
+| SimplyCodes | 17 | 12 | 5 |
+| RetailMeNot | 17 | 12 | 5 |
+| Coupons.com | 13 | 9 | 4 |
+| **Total** | **47** | **33** | **14** |
+
+- **What it covers:** codes this repo logged as active on 16 December 2026, revisited overnight on 23 to 24 December, at 6 stores.
+- **What it can't say:** whether any code was removed, or how the sites compare. The screenshots show only part of each page, so a missing code could not be confirmed as gone.
+- **Listed is not working.** No code was tested at checkout.
+- **Small sample:** resampling the 6 stores moves the 70% lower bound anywhere from 45% to 83%.
+
+The rules were written before the revisit, and the changes to them are logged in [revisit/method.md](revisit/method.md). Data: [revisit/revisit_log.csv](revisit/revisit_log.csv).
 
 ## Reproduce
 
 ```bash
 python lifespan/sensitivity.py          # table and chart
-python lifespan/revisit/revisit.py      # after revisit_log.csv is filled in
+python lifespan/revisit/revisit.py      # revisit result
 ```
 
 Published figures were read in December 2026. The live pages update, so later numbers may differ.

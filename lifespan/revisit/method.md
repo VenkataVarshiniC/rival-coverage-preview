@@ -1,6 +1,6 @@
 # Revisit: are the December 16 codes still listed?
 
-**Status:** rules written before the revisit. No revisit data has been collected yet.
+**Status:** collected on 23 to 24 December 2026 (Eastern time). The rules below were written before the revisit. What changed is under Deviations.
 
 ## Question
 
@@ -38,3 +38,13 @@ All 47 rows in `data/codes_log.csv` that are a visible code, marked active and n
 - The 16 December pages may not have been captured completely. That doesn't bias this question, because it only follows codes that were seen.
 - Codes seen on 16 December were already some unknown number of days old. This is how long listed codes *stay* listed, not their full life.
 - The window covers Christmas, when offers change faster than usual.
+
+## Deviations
+
+| Date | What changed | Why |
+|---|---|---|
+| 2026-12-24 | 14 of 47 codes stay `unclear` and were not rechecked | The screenshots show only part of each page, so a code that isn't visible can't be called gone. The Factor page on Coupons.com has no visit time or screenshot |
+| 2026-12-24 | The result is reported as a lower bound, `yes` ÷ all 47, instead of `yes` ÷ (`yes` + `no`) | With partial pages, a code could be confirmed as listed but not as missing. The planned number would be 33 of 33, or 100%, which would look like a finding when it only reflects how the pages were captured |
+| 2026-12-24 | The split by "verified" badge is not reported | With no confirmed `no`, it would compare which codes were captured, not which codes lasted |
+
+Every `yes` was checked against the 19 screenshots. They are held privately, because they show third-party pages and one shows what look like personal referral codes.

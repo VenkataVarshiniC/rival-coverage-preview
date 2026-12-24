@@ -12,33 +12,37 @@ rows = [r for r in everything if r["obs_id"].strip()]   # rows without an obs_id
 for r in rows:
     r["still_listed"] = r["still_listed"].strip().lower()
 
-bad = [r["obs_id"] for r in rows if r["still_listed"] not in STATUSES or not r["revisit_time"].strip()]
+bad = [r["obs_id"] for r in rows if r["still_listed"] not in STATUSES
+       or (r["still_listed"] != "unclear" and not r["revisit_time"].strip())]
 if bad:
     sys.exit(f"{len(bad)} of {len(rows)} rows still need still_listed and revisit_time: {', '.join(bad[:8])}")
 
-graded = [r for r in rows if r["still_listed"] != "unclear"]
-if not graded:
-    sys.exit("Every row is unclear, so there is nothing to report.")
 
-
-def share(group):
+def lowest(group):
+    """Share confirmed still listed, counting every unclear code as if it were gone."""
     return sum(r["still_listed"] == "yes" for r in group) / len(group)
 
 
+def highest(group):
+    """Share still listed if every unclear code turned out to be listed."""
+    return sum(r["still_listed"] != "no" for r in group) / len(group)
+
+
 clusters = defaultdict(list)
-for r in graded:
+for r in rows:
     clusters[r["merchant_id"]].append(r)
 names, rng = sorted(clusters), random.Random(20261209)
-boot = sorted(share([r for m in rng.choices(names, k=len(names)) for r in clusters[m]]) for _ in range(10_000))
+boot = sorted(lowest([r for m in rng.choices(names, k=len(names)) for r in clusters[m]]) for _ in range(10_000))
 
-print("Codes added at the revisit, not in the main number:", len(everything) - len(rows))
+print("Codes added at the revisit, not counted:", len(everything) - len(rows))
 print("Answers:", dict(Counter(r["still_listed"] for r in rows)))
-print(f"Still listed: {share(graded):.1%} of {len(graded)} codes, "
-      f"95% CI {boot[249]:.0%} to {boot[9749]:.0%}, {len(names)} merchants")
-for field in ("source", "badge_dec16"):
+print(f"Confirmed still listed: at least {lowest(rows):.1%} of {len(rows)} codes "
+      f"(at most {highest(rows):.0%}), {len(names)} merchants")
+print(f"95% bootstrap interval on the lower bound: {boot[249]:.0%} to {boot[9749]:.0%}")
+for field in ("source", "merchant"):
     print(f"\nBy {field} (description only)")
     groups = defaultdict(list)
-    for r in graded:
-        groups[r[field] or "not visible"].append(r)
-    for name, g in sorted(groups.items()):
-        print(f"  {name}: {share(g):.0%} of {len(g)}")
+    for r in rows:
+        groups[r[field]].append(r)
+    for name, g in groups.items():
+        print(f"  {name}: at least {sum(r['still_listed'] == 'yes' for r in g)} of {len(g)}")

@@ -42,7 +42,7 @@ A low share is **not automatically bad for SimplyCodes**. A missing code may be 
 
 ## Next question: how long does a working code keep working?
 
-[lifespan/](lifespan/) starts the follow-up. The closest public figure I found, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a prepared revisit of this round's 47 active codes (not collected yet).
+[lifespan/](lifespan/) starts the follow-up. The closest public figure I found, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a small pilot: at least 33 of this round's 47 active codes (70%) were still listed about a week later, with 14 not determined.
 
 ## How to review this in 5 minutes
 
@@ -84,7 +84,7 @@ analysis.ipynb            validation + analysis
 data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 / in_round_1a mark rounds
 data/codes_log.csv        collection log (one row per listing)
 screenshots/              empty here; captures held privately, available on request
-lifespan/                 follow-up: how long codes last, and the revisit kit
+lifespan/                 follow-up: how long codes last, and the one-week revisit
 writeup.md                one-page write-up of mini round 1a
 outputs/                  headline.json, tables and chart from the notebook
 writeup_template.md       blank template for later rounds
