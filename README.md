@@ -40,6 +40,10 @@ Each row of `data/codes_log.csv` records the page URL and visit time. The page s
 
 A low share is **not automatically bad for SimplyCodes**. A missing code may be one it tested and rejected. That is why the full study needs the verification file. This preview gives a first, transparent reading and a method that can be re-run.
 
+## Next question: how long does a working code keep working?
+
+[lifespan/](lifespan/) starts the follow-up. The best public figure, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a prepared revisit of this round's 47 active codes (not collected yet).
+
 ## How to review this in 5 minutes
 
 1. **[method.md](method.md):** the question, sources, collection rules, grading rules, statistics and reporting rules. It was written before collection, so the analysis can't be fitted to the result afterwards.
@@ -80,6 +84,7 @@ analysis.ipynb            validation + analysis
 data/merchant_panel.csv   48 merchants, 6 categories; in_round_1 / in_round_1a mark rounds
 data/codes_log.csv        collection log (one row per listing)
 screenshots/              empty here; captures held privately, available on request
+lifespan/                 follow-up: how long codes last, and the revisit kit
 writeup.md                one-page write-up of mini round 1a
 outputs/                  headline.json, tables and chart from the notebook
 writeup_template.md       blank template for later rounds
