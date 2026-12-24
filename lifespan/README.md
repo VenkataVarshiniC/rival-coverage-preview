@@ -33,21 +33,24 @@ A shopper's question is a fourth one: *this code worked today, so will it work n
 
 ## Pilot: the December 16 codes, a week later
 
-**37 of 42 codes (88%) were still listed on the same page about a week later** (95% CI 77% to 100%). Another 5 codes could not be determined. Counting those either way gives 79% to 89% of all 47.
+**36 of 43 codes (84%) were still listed on the same page about a week later** (95% CI 75% to 92%). Another 4 codes could not be determined. Counting those either way gives 77% to 85% of all 47.
 
 | Site | Codes followed | Still listed | Gone | Not determined |
 |---|---|---|---|---|
-| SimplyCodes | 17 | 13 | 1 | 3 |
+| SimplyCodes | 17 | 12 | 3 | 2 |
 | RetailMeNot | 17 | 15 | 2 | 0 |
 | Coupons.com | 13 | 9 | 2 | 2 |
-| **Total** | **47** | **37** | **5** | **5** |
+| **Total** | **47** | **36** | **7** | **4** |
 
 - **What it covers:** codes this repo logged as active on 16 December 2026, revisited overnight on 23 to 24 December, at 6 stores.
 - **Listed is not working.** No code was tested at checkout.
-- **Evidence:** 33 of the 37 "still listed" answers were checked against screenshots. The other 4, and all 5 "gone" answers, are the collector's report without a screenshot.
-- **Small sample:** the 5 gone codes are at only 2 stores, Dermstore and Priceline. The sites can't be ranked from this.
+- **Evidence:** 33 of the 36 "still listed" answers were checked against screenshots. The other 3, and all 7 "gone" answers, are the collector's report without a screenshot.
+- **Small sample:** 7 gone codes at 4 stores is too few to rank the sites.
 
-**A pattern to test, not a finding:** on the two rival sites, all 4 codes that disappeared had carried a "verified" badge a week earlier. That is 4 of 13 badged codes, against 0 of 13 determined codes without a badge. Two of the 4 are the same Dermstore code on both sites, so this could easily be chance.
+**Two patterns to test, not findings:**
+
+- **SimplyCodes:** at Levi's, Dermstore and Samsung, the log had 5 codes on 16 December and the screenshots show 5 a week later. At each store, 1 of the 5 had gone and a different code was in the list. The 16 December capture may not have been complete, so the different code may not be new.
+- **Rival sites:** on the two rival sites, all 4 codes that disappeared had carried a "verified" badge a week earlier. That is 4 of 13 badged codes, against 0 of 13 determined codes without a badge. Two of the 4 are the same Dermstore code on both sites, so this could easily be chance.
 
 The rules were written before the revisit, and the departures from them are logged in [revisit/method.md](revisit/method.md). Data: [revisit/revisit_log.csv](revisit/revisit_log.csv).
 
