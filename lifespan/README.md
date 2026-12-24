@@ -1,6 +1,6 @@
 # How long does a working promo code keep working?
 
-**Short answer:** nobody has published it yet. The best public figure, a median of about 7 days, counts only codes that failed. If one in five codes had not failed yet, that median could be past two weeks.
+**Short answer:** I could not find a published answer. The closest public figure I found, a median of about 7 days, counts only codes that failed. If one in five codes had not failed yet, that median could be past two weeks.
 
 ![Share of codes still working under three assumptions](outputs/sensitivity.png)
 

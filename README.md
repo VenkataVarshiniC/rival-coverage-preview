@@ -42,7 +42,7 @@ A low share is **not automatically bad for SimplyCodes**. A missing code may be 
 
 ## Next question: how long does a working code keep working?
 
-[lifespan/](lifespan/) starts the follow-up. The best public figure, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a prepared revisit of this round's 47 active codes (not collected yet).
+[lifespan/](lifespan/) starts the follow-up. The closest public figure I found, a median of about 7 days, counts only codes that failed. If 20% of codes had not failed yet, the median could be past 14 days. The folder has that check, a design for the full study, and a prepared revisit of this round's 47 active codes (not collected yet).
 
 ## How to review this in 5 minutes
 
