@@ -16,17 +16,17 @@ All 47 rows in `data/codes_log.csv` that are a visible code, marked active and n
 
 1. Open each of the 13 pages in `revisit_log.csv` in desktop Chrome, logged out. Do all of them within 24 hours. No scripts.
 2. Look through the whole page, including other tabs and any expired section. Reveal codes the same way as on 16 December.
-3. For each code, write the visit time in `revisited_at` and one word in `status_now`:
-   - `listed`: the same code is there and not marked expired
-   - `expired`: the code is there, but marked expired
-   - `gone`: the whole page was checked and the code is not there
+3. For each code, write the visit time in `revisit_time` and one word in `still_listed`:
+   - `yes`: the same code is there and not marked expired
+   - `no`: the whole page was checked and the code is missing, or it is marked expired (write "expired" in `notes`)
    - `unclear`: the page did not load, or the code could not be revealed
 4. Screenshot every page.
 5. Don't test codes at checkout.
+6. Codes that were not in the 16 December log can be added as extra rows with no `obs_id`. They are left out of the main number. The first capture may have missed some codes, so an extra row is not proof that a code is new.
 
 ## Analysis, fixed now
 
-- **Main number:** `listed` ÷ (`listed` + `expired` + `gone`), all sites together.
+- **Main number:** `yes` ÷ (`yes` + `no`), all sites together.
 - **Interval:** 95% percentile bootstrap over merchants, 10,000 resamples, seed 20261209.
 - **Shown for description only:** the same share by site, and by whether the rival page showed a "verified" badge on 16 December.
 - `unclear` rows are counted beside the result and never folded into it.

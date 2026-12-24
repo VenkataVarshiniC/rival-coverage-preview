@@ -1,4 +1,4 @@
-obs_id,merchant_id,merchant,source,page_url,code,offer_text,badge_dec16,seen_at,revisited_at,status_now,notes
+obs_id,merchant_id,merchant,source,page_url,code,offer_text,badge_dec16,seen_at,still_listed,revisit_time,notes
 O0001,M005,Levi's,simplycodes,https://simplycodes.com/store/levi.com,UNLOCK10,10% off storewide,NA,2026-12-16T14:30:00-05:00,,,
 O0002,M005,Levi's,simplycodes,https://simplycodes.com/store/levi.com,SURPRISE10,10% off storewide,NA,2026-12-16T14:30:00-05:00,,,
 O0003,M005,Levi's,simplycodes,https://simplycodes.com/store/levi.com,EXCLUSIVE30,30% off exclusives for men and women,NA,2026-12-16T14:30:00-05:00,,,
