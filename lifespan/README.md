@@ -52,7 +52,7 @@ A shopper's question is a fourth one: *this code worked today, so will it work n
 - **SimplyCodes:** at Levi's, Dermstore and Samsung, the log had 5 codes on 16 December and the screenshots show 5 a week later. At each store, 1 of the 5 had gone and a different code was in the list. The 16 December capture may not have been complete, so the different code may not be new.
 - **Rival sites:** on the two rival sites, all 4 codes that disappeared had carried a "verified" badge a week earlier. That is 4 of 13 badged codes, against 0 of 13 determined codes without a badge. Two of the 4 are the same Dermstore code on both sites, so this could easily be chance.
 
-The rules were written before the revisit, and the departures from them are logged in [revisit/method.md](revisit/method.md). Data: [revisit/revisit_log.csv](revisit/revisit_log.csv).
+The rules were written before the revisit, and the departures from them are logged in [revisit/method.md](revisit/method.md). Data: [Excel workbook](revisit/revisit_results.xlsx) or [CSV](revisit/revisit_log.csv). The CSV is the source, and the workbook is a formatted copy.
 
 ## Reproduce
 
